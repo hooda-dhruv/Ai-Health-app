@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health Assistant - Chat</title>
+    <link rel="stylesheet" href="chat.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+    <header class="chat-page-header">
+        <a href="index.html" class="back-link">
+            <span class="material-symbols-outlined">arrow_back</span>
+            <span>Back to Home</span>
+        </a>
+        <h1>AI Health Assistant</h1>
+    </header>
+
+    <main class="chat-container" id="chatContainer">
+        <!-- Chat messages will be dynamically inserted here -->
+    </main>
+
+    <footer class="chat-input-area">
+        <div class="chat-input-wrapper">
+            <textarea id="chatInput" placeholder="Describe your symptoms..." rows="1"></textarea>
+            <button id="micBtn" aria-label="Use Voice Input">
+                <span class="material-symbols-outlined">mic</span>
+            </button>
+            <button id="sendMsgBtn" aria-label="Send Message">
+                <span class="material-symbols-outlined">send</span>
+            </button>
+        </div>
+        <p class="disclaimer">
+            Health Assistant is for informational purposes only and does not provide medical advice.
+        </p>
+    </footer>
+
+    <script src="chat.js"></script>
+
+</body>
+</html>

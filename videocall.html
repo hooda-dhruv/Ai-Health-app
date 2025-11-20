@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Call with Doctor</title>
+    <link rel="stylesheet" href="videocall.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <div class="call-wrapper">
+        <!-- Doctor's Video (Main View) -->
+        <div class="doctor-video">
+            <div class="video-placeholder">
+                <span class="placeholder-text">Doctor's Video</span>
+            </div>
+            <div class="doctor-info">
+                <h3>Dr. Smith</h3>
+                <p>Cardiologist</p>
+            </div>
+        </div>
+
+        <!-- User's Video (Picture-in-Picture) -->
+        <div class="user-video">
+            <div class="video-placeholder">
+                <span class="placeholder-text">Your Video</span>
+            </div>
+        </div>
+
+        <!-- Call Controls -->
+        <div class="call-controls">
+            <button class="control-btn" id="mic-btn" aria-label="Mute Microphone"><span class="material-symbols-outlined">mic</span></button>
+            <button class="control-btn" id="video-btn" aria-label="Turn off camera"><span class="material-symbols-outlined">videocam</span></button>
+            <a href="index.html" class="control-btn end-call-btn" id="end-call-btn" aria-label="End Call"><span class="material-symbols-outlined">call_end</span></a>
+        </div>
+    </div>
+</body>
+</html>

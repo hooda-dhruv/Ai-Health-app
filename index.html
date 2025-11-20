@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <!-- You can use an SVG or an image for your logo -->
+            <svg xmlns="http://www.w3.org/2000/svg" height="36" viewBox="0 -960 960 960" width="36" fill="#005a9e"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255T480-840q150 0 255 105T840-480q0 150-105 255T480-120Zm.266-60Q600-180 690-270t90-210q0-120-90-210t-210-90q-119.734 0-209.867 90T270-480q0 120 90.133 210T560-180H480.266ZM450-290v-130H320v-60h130v-130h60v130h130v60H510v130h-60Z"/></svg>
+            <h1> HEALTH ASSISTANT 24X7 </h1>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Peace of mind is just a tap away.</h2>
+                <p>Get instant help for your symptoms or find a doctor near you.</p>
+            </div>
+        </section>
+
+        <section class="search-container">
+            <div class="search-wrapper">
+                <input type="text" id="symptomSearchInput" placeholder="Search for a symptom..." autocomplete="off">
+                <div class="search-results-dropdown" id="searchResults"></div>
+            </div>
+            <button id="mainPageMicBtn" aria-label="Search with Voice">
+                <span class="material-symbols-outlined">mic</span>
+            </button>
+            <button id="symptomSearchBtn" aria-label="Search Symptoms">
+                <span class="material-symbols-outlined">search</span>
+            </button>
+        </section>
+
+        <h3 class="symptoms-title">Or, tap on a common symptom</h3>
+        <section class="symptoms-grid" id="symptomsGrid">
+            <!-- Symptom Card 1: Cough -->
+            <div class="symptom-card" data-symptom="Cough" data-symptom-hindi="खांसी">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">sick</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Cough</span>
+                    <span class="hindi-name">खांसी</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 2: Fever -->
+            <div class="symptom-card" data-symptom="Fever" data-symptom-hindi="बुखार">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">device_thermostat</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Fever</span>
+                    <span class="hindi-name">बुखार</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 3: Headache -->
+            <div class="symptom-card" data-symptom="Headache" data-symptom-hindi="सिरदर्द">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">sentiment_stressed</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Headache</span>
+                    <span class="hindi-name">सिरदर्द</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 4: Stomach Ache -->
+            <div class="symptom-card" data-symptom="Stomach Ache" data-symptom-hindi="पेट दर्द">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">sentiment_very_dissatisfied</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Stomach Ache</span>
+                    <span class="hindi-name">पेट दर्द</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 5: Dizziness -->
+            <div class="symptom-card" data-symptom="Dizziness" data-symptom-hindi="चक्कर आना">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">compost</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Dizziness</span>
+                    <span class="hindi-name">चक्कर आना</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 6: Skin Rash -->
+            <div class="symptom-card" data-symptom="Skin Rash" data-symptom-hindi="चकत्ते">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">dermatology</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Skin Rash</span>
+                    <span class="hindi-name">चकत्ते</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 7: Sore Throat -->
+            <div class="symptom-card" data-symptom="Sore Throat" data-symptom-hindi="गले में खराश">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">sick</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Sore Throat</span>
+                    <span class="hindi-name">गले में खराश</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 8: Body Ache -->
+            <div class="symptom-card" data-symptom="Body Ache" data-symptom-hindi="बदन दर्द">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">personal_injury</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Body Ache</span>
+                    <span class="hindi-name">बदन दर्द</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 9: Runny Nose -->
+            <div class="symptom-card" data-symptom="Runny Nose" data-symptom-hindi="बहती नाक">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">airwave</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Runny Nose</span>
+                    <span class="hindi-name">बहती नाक</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 10: Nausea -->
+            <div class="symptom-card" data-symptom="Nausea" data-symptom-hindi="जी मिचलाना">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">mood_bad</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Nausea</span>
+                    <span class="hindi-name">जी मिचलाना</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 11: Fatigue -->
+            <div class="symptom-card" data-symptom="Fatigue" data-symptom-hindi="थकान">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">bed</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Fatigue</span>
+                    <span class="hindi-name">थकान</span>
+                </div>
+            </div>
+
+            <!-- Symptom Card 12: Chills -->
+            <div class="symptom-card" data-symptom="Chills" data-symptom-hindi="ठंड लगना">
+                <div class="symptom-icon-wrapper">
+                    <span class="material-symbols-outlined">severe_cold</span>
+                </div>
+                <div class="symptom-names">
+                    <span class="english-name">Chills</span>
+                    <span class="hindi-name">ठंड लगना</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer-bottom">
+        <p>&copy; 2024 Health Assistant. All rights reserved.</p>
+        <p>Your 24x7 partner in health.</p>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-overlay" id="chatOverlay"></div>
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header">
+            <h3>AI Health Assistant</h3>
+            <button class="close-chat" id="closeChatBtn">&times;</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <!-- Chat messages will be dynamically inserted here -->
+        </div>
+        <div class="chat-footer">
+            <input type="text" id="chatInput" placeholder="Describe your symptoms..." autocomplete="off">
+            <button id="micBtn" aria-label="Use Voice Input"><span class="material-symbols-outlined">mic</span></button>
+            <button id="sendMsgBtn" aria-label="Send Message"><span class="material-symbols-outlined">send</span></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

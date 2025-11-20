@@ -1,0 +1,114 @@
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #202124; /* Dark background for video calls */
+    height: 100vh;
+    margin: 0;
+    color: white;
+    overflow: hidden; /* Prevent scrollbars */
+}
+
+.call-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.doctor-video {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #3c4043;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-text {
+    color: #9aa0a6;
+    font-size: 1.2rem;
+}
+
+.doctor-info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.5);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+}
+
+.doctor-info h3, .doctor-info p {
+    margin: 0;
+}
+
+.user-video {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 25%;
+    max-width: 220px;
+    height: auto;
+    aspect-ratio: 16/9;
+    border: 2px solid white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.call-controls {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(60, 64, 67, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    display: flex;
+    gap: 1rem;
+}
+
+.control-btn {
+    background: #5f6368;
+    color: white;
+    border: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s ease;
+}
+
+.control-btn:hover {
+    background: #7c8186;
+}
+
+.control-btn .material-symbols-outlined {
+    font-size: 28px;
+}
+
+.end-call-btn {
+    background: #ea4335;
+    text-decoration: none;
+}
+
+.end-call-btn:hover {
+    background: #f28b82;
+}
+
+@media (max-width: 600px) {
+    .user-video {
+        width: 35%;
+    }
+}
